@@ -9,6 +9,7 @@ Here's a full list of my crosswords that have been published in news outlets, al
 
 <small>(\* = subscription required)</small>
 
+Wednesday, Dec. 2, 2026 | _The New York Times_ | [Letter Openers (Midi)](https://www.nytimes.com/crosswords/game/midi/2026/12/02)\*
 Monday, Nov. 2, 2026 | _The New York Times_ | [Going Back for Seconds (Midi)](https://www.nytimes.com/crosswords/game/midi/2026/11/02)\*
 Wednesday, Sep. 16, 2026 | _The New York Times_ | [The Mini](https://www.nytimes.com/crosswords/game/mini/2026/09/16)\*
 Tuesday, Sep. 15, 2026 | _The New York Times_ | [Mystery Mini](https://www.nytimes.com/games/bonus/crossword/mini/2026-09-15)\*
